@@ -1,0 +1,17 @@
+[
+  {
+    "isbn": "9780140449136",
+    "title": "The Odyssey",
+    "author": "Homer",
+    "reviews": {
+      "alice": "Wonderful epic",
+      "bob": "A bit dense but rewarding"
+    }
+  },
+  {
+    "isbn": "9780307269997",
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "reviews": {}
+  }
+]
